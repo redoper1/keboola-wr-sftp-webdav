@@ -1,0 +1,180 @@
+repo_name: redoper1/keboola-wr-sftp-webdav
+report_id: d2e5e6e3721d847a77d1c4a85b9a0bdf
+version: 0.1
+repo_type: Public
+timestamp: '2024-02-08T20:04:31+00:00'
+requested_by: redoper1
+provider: github
+branch: master
+detected_tools_count: 12
+tools:
+- name: JavaScript
+  description: Lightweight, interpreted, object-oriented language with first-class
+    functions
+  website_url: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+  open_source: true
+  hosted_saas: false
+  category: Languages & Frameworks
+  sub_category: Languages
+  image_url: https://img.stackshare.io/service/1209/javascript.jpeg
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav
+  detection_source: Repo Metadata
+- name: Docker
+  description: Enterprise Container Platform for High-Velocity Innovation.
+  website_url: https://www.docker.com/
+  license: Apache-2.0
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Virtual Machine Platforms & Containers
+  image_url: https://img.stackshare.io/service/586/n4u37v9t_400x400.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav
+  detection_source: Repo Metadata
+- name: Git
+  description: Fast, scalable, distributed revision control system
+  website_url: http://git-scm.com/
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Version Control System
+  image_url: https://img.stackshare.io/service/1046/git.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav
+  detection_source: Repo Metadata
+- name: npm
+  description: The package manager for JavaScript.
+  website_url: https://www.npmjs.com/
+  open_source: false
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Front End Package Manager
+  image_url: https://img.stackshare.io/service/1120/lejvzrnlpb308aftn31u.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package.json
+  detection_source: package.json
+  last_updated_by: Radek Tomasek
+  last_updated_on: 2016-12-04 18:46:23.000000000 Z
+- name: Bluebird
+  description: A full featured promise library with unmatched performance
+  website_url: https://github.com/petkaantonov/bluebird/
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: Javascript Utilities & Libraries
+  image_url: https://img.stackshare.io/service/11991/bb.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package.json
+  detection_source: package.json
+  last_updated_by: David Rychlý
+  last_updated_on: 2020-07-21 11:08:41.000000000 Z
+- name: Lodash
+  description: A JavaScript utility library
+  website_url: https://lodash.com
+  version: 4.17.19
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: Javascript Utilities & Libraries
+  image_url: https://img.stackshare.io/service/2438/lodash.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package-lock.json
+  detection_source: package.json
+  last_updated_by: David Rychlý
+  last_updated_on: 2020-07-21 11:08:41.000000000 Z
+- name: Moment.js
+  description: A JavaScript date library for parsing, validating, manipulating, and
+    formatting dates
+  website_url: http://momentjs.com/
+  version: 2.27.0
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: Javascript Utilities & Libraries
+  image_url: https://img.stackshare.io/service/3643/Xrtdc94q_400x400.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package-lock.json
+  detection_source: package.json
+  last_updated_by: David Rychlý
+  last_updated_on: 2020-07-21 11:08:41.000000000 Z
+- name: nconf
+  website_url: https://github.com/indexzero/nconf
+  open_source: false
+  hosted_saas: false
+  image_url: https://img.stackshare.io/service/7721/4624.jpeg
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package.json
+  detection_source: package.json
+  last_updated_by: Radek Tomasek
+  last_updated_on: 2017-03-19 21:39:07.000000000 Z
+- name: babel-polyfill
+  description: Provides polyfills necessary for a full ES2015+ environment
+  package_url: https://www.npmjs.com/babel-polyfill
+  version: 6.26.0
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: npm Packages
+  image_url: https://img.stackshare.io/package/15867/default_6743ba96cf149a3c3c68a185199f9705d6eff80e.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package-lock.json
+  detection_source: package.json
+  last_updated_by: Radek Tomasek
+  last_updated_on: 2017-03-19 21:39:07.000000000 Z
+- name: commander
+  description: The complete solution for node.js command-line programs
+  package_url: https://www.npmjs.com/commander
+  version: 2.20.3
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: npm Packages
+  image_url: https://img.stackshare.io/package/15829/default_50135978d26eba7c09093ceb23b96d522898e4eb.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package-lock.json
+  detection_source: package.json
+  last_updated_by: David Rychlý
+  last_updated_on: 2020-07-21 11:08:41.000000000 Z
+- name: moment
+  description: Parse, validate, manipulate, and display dates
+  package_url: https://www.npmjs.com/moment
+  version: 2.27.0
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: npm Packages
+  image_url: https://img.stackshare.io/package/15847/default_4479dbac220be99e50e724b2df6cf415241d71fd.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package-lock.json
+  detection_source: package.json
+  last_updated_by: David Rychlý
+  last_updated_on: 2020-07-21 11:08:41.000000000 Z
+  vulnerabilities:
+  - name: 'Path Traversal: ''dir/../../filename'' in moment.locale'
+    cve_id: CVE-2022-24785
+    cve_url: https://github.com/advisories/GHSA-8hfj-j24r-96c4
+    detected_date: Apr 9
+    severity: high
+    first_patched: 2.29.2
+  - name: Moment.js vulnerable to Inefficient Regular Expression Complexity
+    cve_id: CVE-2022-31129
+    cve_url: https://github.com/advisories/GHSA-wc69-rhjr-hc9g
+    detected_date: Jul 7
+    severity: high
+    first_patched: 2.29.4
+- name: nconf
+  description: Hierarchical node.js configuration with files
+  package_url: https://www.npmjs.com/nconf
+  version: 0.8.5
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Libraries
+  sub_category: npm Packages
+  image_url: https://img.stackshare.io/package/16591/default_50c9ed1615a25628505ab53def64d82450ced26b.png
+  detection_source_url: https://github.com/redoper1/keboola-wr-sftp-webdav/blob/master/package-lock.json
+  detection_source: package.json
+  last_updated_by: Radek Tomasek
+  last_updated_on: 2017-03-19 21:39:07.000000000 Z
+  vulnerabilities:
+  - name: Prototype Pollution in nconf
+    cve_id: CVE-2022-21803
+    cve_url: https://github.com/advisories/GHSA-6xwr-q98w-rvg7
+    detected_date: Apr 27
+    severity: high
+    first_patched: 0.11.4
