@@ -2,7 +2,7 @@ repo_name: redoper1/keboola-wr-sftp-webdav
 report_id: d2e5e6e3721d847a77d1c4a85b9a0bdf
 version: 0.1
 repo_type: Public
-timestamp: '2024-02-08T20:04:31+00:00'
+timestamp: '2024-02-29T19:58:04+00:00'
 requested_by: redoper1
 provider: github
 branch: master
